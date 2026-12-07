@@ -48,8 +48,10 @@ img[alt*="centre"] {
   background: rgba(0, 0, 0, 0.85);
   z-index: 9999;
   padding: 2rem;
+  box-sizing: border-box; /* the base theme also sets width/height: 100% */
+  overflow: hidden; /* a zoomed image must not create scrollbars */
   cursor: zoom-out;
-  touch-action: none; /* helps with long-press/pointer events */
+  touch-action: none; /* taps, drags and pinches are handled in JS, not by browser scroll/zoom */
 }
 .lightbox.open {
   display: grid;
@@ -58,20 +60,24 @@ img[alt*="centre"] {
 .lightbox img {
   max-width: calc(100vw - 4rem);
   max-height: calc(100vh - 4rem);
+  margin: 0; /* the base theme's margin-top pushes the picture off center */
   box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.5);
-  cursor: auto;
+  cursor: zoom-in;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-user-drag: none;
+  -webkit-touch-callout: none;
   transition: transform 0.18s ease;
-  transform-origin: var(--ox, 50%) var(--oy, 50%);
-  /* default zoom level: tweak as needed */
-  --zoom: 1;
+  transform-origin: center; /* the zoom math in note.njk assumes this */
+  /* how far a click/tap zooms in: tweak as needed (pinch goes up to 5x) */
+  --zoom: 2.5;
 }
 
-/* Hover zoom (desktop) */
-.lightbox img:hover {
-  transform: scale(var(--zoom));
-}
-
-/* Programmatic zoom (touch long-press) */
 .lightbox img.zoomed {
-  transform: scale(var(--zoom));
+  cursor: zoom-out;
+}
+
+/* No easing while fingers are down, so the picture tracks them exactly */
+.lightbox img.gesturing {
+  transition: none;
 }

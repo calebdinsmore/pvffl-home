@@ -99,13 +99,68 @@ permalink: "notes/{{ page.fileSlug | slugify }}/"
     overlay.className = 'lightbox';
     const full = document.createElement('img');
     full.alt = '';
+    full.draggable = false;
     overlay.append(full);
     document.body.append(overlay);
 
-    // Close when clicking the backdrop
-    overlay.addEventListener('click', (e) => {
-      if (e.target === overlay) overlay.classList.remove('open');
-    });
+    // View state: scale s around the image's center, then translate by (tx, ty) px.
+    // A picture point u px from the unscaled image's center lands at center + t + s * u.
+    const MAX_ZOOM = 5;
+    const MOVE_TOL = 8; // px a finger can wiggle and still count as a tap
+    let s = 1, tx = 0, ty = 0;
+    let dragged = false; // the last touch panned or pinched, so its click is not a tap
+    const pts = new Map(); // touch pointers down: id -> {x, y}
+    let pinch = null, startX = 0, startY = 0, mouseX = 0, mouseY = 0, gestureS = 1;
+
+    // offset* ignores the transform, so these describe the unscaled image. The overlay
+    // is fixed at inset 0, so offsetLeft/offsetTop are viewport coordinates.
+    const cx = () => full.offsetLeft + full.offsetWidth / 2;
+    const cy = () => full.offsetTop + full.offsetHeight / 2;
+    const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
+    const clickZoom = () => clamp(
+      parseFloat(getComputedStyle(full).getPropertyValue('--zoom')) || 2.5, 1, MAX_ZOOM);
+
+    // On an axis where the scaled picture is bigger than the screen, keep it covering
+    // the screen; where it is smaller, keep it centered.
+    function bound(t, c, size, view) {
+      const half = (size * s) / 2;
+      const lo = view - c - half, hi = half - c;
+      return lo > hi ? view / 2 - c : clamp(t, lo, hi);
+    }
+
+    function render() {
+      if (s <= 1) {
+        s = 1; tx = 0; ty = 0;
+        full.style.transform = '';
+      } else {
+        tx = bound(tx, cx(), full.offsetWidth, overlay.clientWidth);
+        ty = bound(ty, cy(), full.offsetHeight, overlay.clientHeight);
+        full.style.transform = `translate(${tx}px, ${ty}px) scale(${s})`;
+      }
+      full.classList.toggle('zoomed', s > 1);
+    }
+
+    // Mouse: the picture spot under the pointer matches the pointer's spot on the
+    // unscaled image, so moving across the image sweeps the zoomed view across it
+    function follow(x, y) {
+      const w = full.offsetWidth, h = full.offsetHeight;
+      tx = x - cx() - s * w * (clamp((x - full.offsetLeft) / w, 0, 1) - 0.5);
+      ty = y - cy() - s * h * (clamp((y - full.offsetTop) / h, 0, 1) - 0.5);
+      render();
+    }
+
+    function reset() {
+      s = 1;
+      pts.clear();
+      pinch = null;
+      full.classList.remove('gesturing');
+      render();
+    }
+
+    function close() {
+      overlay.classList.remove('open');
+      reset();
+    }
 
     // Open for any IMG on page
     document.addEventListener('click', (e) => {
@@ -114,74 +169,114 @@ permalink: "notes/{{ page.fileSlug | slugify }}/"
         e.preventDefault?.(); // stop <a><img></a> navigation
         full.src = t.dataset.full || t.currentSrc || t.src;
         full.alt = t.alt || '';
+        mouseX = e.clientX;
+        mouseY = e.clientY;
+        reset();
         overlay.classList.add('open');
-        full.classList.remove('zoomed');
       }
     });
 
     // ESC to close
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') overlay.classList.remove('open');
+      if (e.key === 'Escape') close();
     });
 
     // Prevent context menu on long-press (iOS/Safari)
     full.addEventListener('contextmenu', (e) => e.preventDefault());
 
-    // Update transform-origin to where the pointer is (nice targeted zoom)
-    function setOriginFromEvent(img, e) {
-      const rect = img.getBoundingClientRect();
-      const x = ('clientX' in e) ? e.clientX : (e.touches?.[0]?.clientX ?? rect.left + rect.width/2);
-      const y = ('clientY' in e) ? e.clientY : (e.touches?.[0]?.clientY ?? rect.top + rect.height/2);
-      const ox = ((x - rect.left) / rect.width) * 100;
-      const oy = ((y - rect.top) / rect.height) * 100;
-      img.style.setProperty('--ox', ox + '%');
-      img.style.setProperty('--oy', oy + '%');
+    // Click/tap the picture to zoom in on that spot and again to zoom out; the backdrop closes
+    overlay.addEventListener('click', (e) => {
+      if (dragged) { dragged = false; return; }
+      if (e.target !== full) return close();
+      s = s > 1 ? 1 : clickZoom();
+      follow(e.clientX, e.clientY);
+    });
+
+    // Two fingers down: remember their spread and the picture point under their midpoint
+    function startPinch() {
+      const [a, b] = pts.values();
+      pinch = {
+        d: Math.hypot(a.x - b.x, a.y - b.y) || 1,
+        s,
+        ux: ((a.x + b.x) / 2 - cx() - tx) / s,
+        uy: ((a.y + b.y) / 2 - cy() - ty) / s,
+      };
+      dragged = true;
     }
 
-    // Desktop: move origin as mouse moves
-    full.addEventListener('mousemove', (e) => setOriginFromEvent(full, e));
+    overlay.addEventListener('pointerdown', (e) => {
+      if (e.pointerType === 'mouse') { dragged = false; return; }
+      if (pts.size === 0) {
+        dragged = false;
+        startX = e.clientX;
+        startY = e.clientY;
+      }
+      pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (pts.size === 2) startPinch();
+      full.classList.add('gesturing'); // follow fingers with no easing
+    });
 
-    // Touch: long-press to zoom while held
-    let pressTimer = null;
-    let pressed = false;
-    const LONG_PRESS_MS = 300;
-    const MOVE_TOL = 8;
-    let startX = 0, startY = 0;
-
-    function clearPress() {
-      if (pressTimer) { clearTimeout(pressTimer); pressTimer = null; }
-    }
-
-    full.addEventListener('pointerdown', (e) => {
-      if (e.pointerType === 'mouse') return; // mouse uses hover
-      pressed = true;
-      startX = e.clientX; startY = e.clientY;
-      setOriginFromEvent(full, e);
-      clearPress();
-      pressTimer = setTimeout(() => {
-        if (pressed) full.classList.add('zoomed');
-      }, LONG_PRESS_MS);
-    }, { passive: true });
-
-    full.addEventListener('pointermove', (e) => {
-      if (!pressed) return;
-      // cancel long-press if user moves too far (to avoid accidental zoom)
-      if (Math.hypot(e.clientX - startX, e.clientY - startY) > MOVE_TOL) {
-        pressed = false;
-        clearPress();
-        full.classList.remove('zoomed');
+    overlay.addEventListener('pointermove', (e) => {
+      if (e.pointerType === 'mouse') {
+        mouseX = e.clientX;
+        mouseY = e.clientY;
+        if (s > 1) follow(mouseX, mouseY);
         return;
       }
-      setOriginFromEvent(full, e);
-    }, { passive: true });
+      const p = pts.get(e.pointerId);
+      if (!p) return;
+      const dx = e.clientX - p.x, dy = e.clientY - p.y;
+      p.x = e.clientX;
+      p.y = e.clientY;
+      if (pinch) {
+        // Pinch: scale with the fingers' spread, and keep the picture point that started
+        // under their midpoint under it, so moving both fingers pans too
+        const [a, b] = pts.values();
+        s = clamp((pinch.s * Math.hypot(a.x - b.x, a.y - b.y)) / pinch.d, 1, MAX_ZOOM);
+        tx = (a.x + b.x) / 2 - cx() - s * pinch.ux;
+        ty = (a.y + b.y) / 2 - cy() - s * pinch.uy;
+        render();
+      } else if (s > 1) {
+        // One finger drags the zoomed picture
+        if (!dragged && Math.hypot(e.clientX - startX, e.clientY - startY) < MOVE_TOL) return;
+        dragged = true;
+        tx += dx;
+        ty += dy;
+        render();
+      }
+    });
 
-    function endPress() {
-      pressed = false;
-      clearPress();
-      full.classList.remove('zoomed');
+    function endTouch(e) {
+      if (!pts.delete(e.pointerId)) return;
+      pinch = null;
+      if (pts.size >= 2) startPinch();
+      if (pts.size === 0) {
+        full.classList.remove('gesturing');
+        if (s < 1.1) { s = 1; render(); } // a pinch that ends near 1x eases back to fit
+      }
     }
-    full.addEventListener('pointerup', endPress, { passive: true });
-    full.addEventListener('pointercancel', endPress, { passive: true });
+    overlay.addEventListener('pointerup', endTouch);
+    overlay.addEventListener('pointercancel', endTouch);
+
+    // Trackpad pinch: Chrome and Firefox send ctrl+wheel, Safari sends gesture events.
+    // Blocking these also keeps the browser from zooming the whole page instead.
+    overlay.addEventListener('wheel', (e) => {
+      if (!e.ctrlKey) return;
+      e.preventDefault();
+      s = clamp(s * Math.exp(-clamp(e.deltaY, -50, 50) / 100), 1, MAX_ZOOM);
+      follow(e.clientX, e.clientY);
+    }, { passive: false });
+
+    overlay.addEventListener('gesturestart', (e) => {
+      e.preventDefault();
+      gestureS = s;
+    });
+    overlay.addEventListener('gesturechange', (e) => {
+      e.preventDefault();
+      if (pts.size) return; // touch screens pinch through the pointer events above
+      s = clamp(gestureS * e.scale, 1, MAX_ZOOM);
+      follow(e.clientX ?? mouseX, e.clientY ?? mouseY);
+    });
   })();
   </script>
 </html>
