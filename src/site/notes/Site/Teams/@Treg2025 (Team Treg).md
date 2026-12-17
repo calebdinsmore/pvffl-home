@@ -6,8 +6,8 @@
 --- 
 # Trophy Case
 
-![BronzeMedal.png](/img/user/z_Assets/img/BronzeMedal.png)
-<mark class="orange mark-default">2022 Prairie View North 3rd Place Finisher</mark>
+![2026-north-pts-banner-treg2025.png|2026 Prairie View North Points Leader banner|145](/img/user/z_Assets/img/trophies/2026-north-pts-banner-treg2025.png) ![2022-north-third-banner-treg2025.png|2022 Prairie View North Playoff Third Place banner|145](/img/user/z_Assets/img/trophies/2022-north-third-banner-treg2025.png)
+
 # Season Statistics
 | **League (Season)** | **Regular Season W/L** | **Playoff Finish** | **[[Site/Glossary/Absolute Win-Loss (AWL)\|AWL]]** | **Points-For** |
 | ------------------- | ---------------------- | ------------------ | ------------------------------------ | -------------- |

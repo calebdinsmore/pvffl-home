@@ -6,11 +6,10 @@
 --- 
 # Trophy Case
 
-![BronzeMedal.png](/img/user/z_Assets/img/BronzeMedal.png)
-<mark class="orange mark-border">2025 Prairie View South 3rd Place Finisher</mark>
+![2024-north-league-trophy-lorih.png|2024 Prairie View North League Champion trophy|145](/img/user/z_Assets/img/trophies/2024-north-league-trophy-lorih.png)
 
-![LeagueChamp64.png](/img/user/z_Assets/img/LeagueChamp64.png)
-<mark class="yellow mark-border">2024 Prairie View North Champion</mark>
+![2026-south-reg-banner-lorih.png|2026 Prairie View South Regular Season Winner banner|145](/img/user/z_Assets/img/trophies/2026-south-reg-banner-lorih.png) ![2026-south-pts-banner-lorih.png|2026 Prairie View South Points Leader banner|145](/img/user/z_Assets/img/trophies/2026-south-pts-banner-lorih.png) ![2025-south-third-banner-lorih.png|2025 Prairie View South Playoff Third Place banner|145](/img/user/z_Assets/img/trophies/2025-south-third-banner-lorih.png) ![2024-north-league-banner-lorih.png|2024 Prairie View North League Champion banner|145](/img/user/z_Assets/img/trophies/2024-north-league-banner-lorih.png)
+
 # Season Statistics
 | **League (Season)** | **Regular Season W/L** | **Playoff Finish** | **[[Site/Glossary/Absolute Win-Loss (AWL)\|AWL]]** | **Points-For** |
 | ------------------- | ---------------------- | ------------------ | ------------------------------------ | -------------- |

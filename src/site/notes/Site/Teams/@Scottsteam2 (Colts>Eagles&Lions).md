@@ -6,12 +6,12 @@
 --- 
 # Trophy Case
 
-![SilverMedal.png](/img/user/z_Assets/img/SilverMedal.png)
-<mark class="grey mark-border">2022 Prairie View North Runner-Up</mark>
+![2022-north-run-banner-scottsteam2.png|2022 Prairie View North Playoff Runner-Up banner|145](/img/user/z_Assets/img/trophies/2022-north-run-banner-scottsteam2.png)
+
 # Season Statistics
-| **League (Season)** | **Regular Season W/L** | **Playoff Finish** | **[[Site/Glossary/Absolute Win-Loss (AWL)\|AWL]]** | **Points-For** |
-| ------------------- | ---------------------- | ------------------ | ------------------------------------ | -------------- |
-| Prairie View North (2022) | 9-5 | #2 Runner-up | 61-37 | 1662.8 |
+| **League (Season)**       | **Regular Season W/L** | **Playoff Finish** | **[[Site/Glossary/Absolute Win-Loss (AWL)\|AWL]]** | **Points-For** |
+| ------------------------- | ---------------------- | ------------------ | ------------------------------------ | -------------- |
+| Prairie View North (2022) | 9-5                    | #2 Runner-up       | 61-37                                | 1662.8         |
 # All-Time Statistics
 |                                                | **Stat** | **Rank** |
 | ---------------------------------------------- | -------- | -------- |

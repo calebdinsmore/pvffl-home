@@ -6,8 +6,10 @@
 --- 
 # Trophy Case
 
-![ChampTrophy128.png](/img/user/z_Assets/img/ChampTrophy128.png)
-<mark class="yellow">2022 PVFFL Grand Champion</mark>
+![2022-pvffl-grand-trophy-kathy8.png|2022 PVFFL Grand Champion trophy|145](/img/user/z_Assets/img/trophies/2022-pvffl-grand-trophy-kathy8.png) ![2022-north-league-trophy-kathy8.png|2022 Prairie View North League Champion trophy|145](/img/user/z_Assets/img/trophies/2022-north-league-trophy-kathy8.png)
+
+![2022-pvffl-grand-banner-kathy8.png|2022 PVFFL Grand Champion banner|145](/img/user/z_Assets/img/trophies/2022-pvffl-grand-banner-kathy8.png) ![2022-north-league-banner-kathy8.png|2022 Prairie View North League Champion banner|145](/img/user/z_Assets/img/trophies/2022-north-league-banner-kathy8.png) ![2022-north-reg-banner-kathy8.png|2022 Prairie View North Regular Season Winner banner|145](/img/user/z_Assets/img/trophies/2022-north-reg-banner-kathy8.png) ![2022-north-pts-banner-kathy8.png|2022 Prairie View North Points Leader banner|145](/img/user/z_Assets/img/trophies/2022-north-pts-banner-kathy8.png)
+
 # Season Statistics
 | **League (Season)** | **Regular Season W/L** | **Playoff Finish** | **[[Site/Glossary/Absolute Win-Loss (AWL)\|AWL]]** | **Points-For** |
 | ------------------- | ---------------------- | ------------------ | ------------------------------------ | -------------- |

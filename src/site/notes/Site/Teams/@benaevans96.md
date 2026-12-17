@@ -5,7 +5,9 @@
 # @benaevans96
 --- 
 # Trophy Case
-![404.png](/img/user/z_Assets/img/404.png)
+
+![2024-north-reg-banner-benaevans96.png|2024 Prairie View North Regular Season Winner banner|145](/img/user/z_Assets/img/trophies/2024-north-reg-banner-benaevans96.png)
+
 # Season Statistics
 | **League (Season)** | **Regular Season W/L** | **Playoff Finish** | **[[Site/Glossary/Absolute Win-Loss (AWL)\|AWL]]** | **Points-For** |
 | ------------------- | ---------------------- | ------------------ | ------------------------------------ | -------------- |

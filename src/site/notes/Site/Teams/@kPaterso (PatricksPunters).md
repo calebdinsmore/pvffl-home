@@ -6,8 +6,8 @@
 --- 
 # Trophy Case
 
-![SilverMedal.png](/img/user/z_Assets/img/SilverMedal.png)
-<mark class="grey mark-border">2024 Prairie View South Runner-Up</mark>
+![2023-pvffl-run-banner-kpaterso.png|2023 Prairie View Playoff Runner-Up banner|145](/img/user/z_Assets/img/trophies/2023-pvffl-run-banner-kpaterso.png)
+
 # Season Statistics
 | **League (Season)** | **Regular Season W/L** | **Playoff Finish** | **[[Site/Glossary/Absolute Win-Loss (AWL)\|AWL]]** | **Points-For** |
 | ------------------- | ---------------------- | ------------------ | ------------------------------------ | -------------- |

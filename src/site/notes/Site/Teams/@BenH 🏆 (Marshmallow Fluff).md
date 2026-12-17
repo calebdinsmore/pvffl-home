@@ -6,17 +6,10 @@
 ---
 # Trophy Case
 
-![ChampTrophy128.png](/img/user/z_Assets/img/ChampTrophy128.png)
-<mark class="yellow">2025 PVFFL Grand Champion</mark>
+![2025-pvffl-grand-trophy-benh.png|2025 PVFFL Grand Champion trophy|145](/img/user/z_Assets/img/trophies/2025-pvffl-grand-trophy-benh.png) ![2024-pvffl-grand-trophy-benh.png|2024 PVFFL Grand Champion trophy|145](/img/user/z_Assets/img/trophies/2024-pvffl-grand-trophy-benh.png) ![2025-north-league-trophy-benh.png|2025 Prairie View North League Champion trophy|145](/img/user/z_Assets/img/trophies/2025-north-league-trophy-benh.png) ![2024-south-league-trophy-benh.png|2024 Prairie View South League Champion trophy|145](/img/user/z_Assets/img/trophies/2024-south-league-trophy-benh.png)
 
-![ChampTrophy128.png](/img/user/z_Assets/img/ChampTrophy128.png)
-<mark class="yellow">2024 PVFFL Grand Champion</mark>
+![2025-pvffl-grand-banner-benh.png|2025 PVFFL Grand Champion banner|145](/img/user/z_Assets/img/trophies/2025-pvffl-grand-banner-benh.png) ![2025-north-league-banner-benh.png|2025 Prairie View North League Champion banner|145](/img/user/z_Assets/img/trophies/2025-north-league-banner-benh.png) ![2025-north-pts-banner-benh.png|2025 Prairie View North Points Leader banner|145](/img/user/z_Assets/img/trophies/2025-north-pts-banner-benh.png) ![2024-pvffl-grand-banner-benh.png|2024 PVFFL Grand Champion banner|145](/img/user/z_Assets/img/trophies/2024-pvffl-grand-banner-benh.png) ![2024-south-league-banner-benh.png|2024 Prairie View South League Champion banner|145](/img/user/z_Assets/img/trophies/2024-south-league-banner-benh.png)
 
-![LeagueChamp64.png](/img/user/z_Assets/img/LeagueChamp64.png)
-<mark class="yellow mark-border">2025 Prairie View North Champion</mark>
-
-![LeagueChamp64.png](/img/user/z_Assets/img/LeagueChamp64.png)
-<mark class="yellow mark-border">2024 Prairie View South Champion</mark>
 # Season Statistics
 | **League (Season)**       | **Regular Season W/L** | **Playoff Finish** | **[[Site/Glossary/Absolute Win-Loss (AWL)\|AWL]]** | **Points-For** |
 | ------------------------- | ---------------------- | ------------------ | ------------------------------------ | -------------- |

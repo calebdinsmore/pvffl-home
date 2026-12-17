@@ -5,7 +5,9 @@
 # @MarkH
 --- 
 # Trophy Case
-![404.png](/img/user/z_Assets/img/404.png)
+
+![2022-south-third-banner-markh.png|2022 Prairie View South Playoff Third Place banner|145](/img/user/z_Assets/img/trophies/2022-south-third-banner-markh.png)
+
 # Season Statistics
 | **League (Season)** | **Regular Season W/L** | **Playoff Finish** | **[[Site/Glossary/Absolute Win-Loss (AWL)\|AWL]]** | **Points-For** |
 | ------------------- | ---------------------- | ------------------ | ------------------------------------ | -------------- |

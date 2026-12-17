@@ -6,8 +6,8 @@
 --- 
 # Trophy Case
 
-![BronzeMedal.png](/img/user/z_Assets/img/BronzeMedal.png)
-<mark class="orange mark-default">2023 Prairie View 3rd Place Finisher</mark>
+![2023-pvffl-third-banner-jcrepinsek.png|2023 Prairie View Playoff Third Place banner|145](/img/user/z_Assets/img/trophies/2023-pvffl-third-banner-jcrepinsek.png)
+
 # Season Statistics
 | **League (Season)** | **Regular Season W/L** | **Playoff Finish** | **[[Site/Glossary/Absolute Win-Loss (AWL)\|AWL]]** | **Points-For** |
 | ------------------- | ---------------------- | ------------------ | ------------------------------------ | -------------- |

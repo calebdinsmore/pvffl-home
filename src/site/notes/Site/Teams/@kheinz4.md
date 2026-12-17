@@ -6,8 +6,10 @@
 --- 
 # Trophy Case
 
-![LeagueChamp64.png](/img/user/z_Assets/img/LeagueChamp64.png)
-<mark class="yellow mark-border">2022 Prairie View South Champion</mark>
+![2022-south-league-trophy-kheinz4.png|2022 Prairie View South League Champion trophy|145](/img/user/z_Assets/img/trophies/2022-south-league-trophy-kheinz4.png)
+
+![2022-south-league-banner-kheinz4.png|2022 Prairie View South League Champion banner|145](/img/user/z_Assets/img/trophies/2022-south-league-banner-kheinz4.png) ![2022-south-reg-banner-kheinz4.png|2022 Prairie View South Regular Season Winner banner|145](/img/user/z_Assets/img/trophies/2022-south-reg-banner-kheinz4.png) ![2022-south-pts-banner-kheinz4.png|2022 Prairie View South Points Leader banner|145](/img/user/z_Assets/img/trophies/2022-south-pts-banner-kheinz4.png)
+
 # Season Statistics
 | **League (Season)** | **Regular Season W/L** | **Playoff Finish** | **[[Site/Glossary/Absolute Win-Loss (AWL)\|AWL]]** | **Points-For** |
 | ------------------- | ---------------------- | ------------------ | ------------------------------------ | -------------- |

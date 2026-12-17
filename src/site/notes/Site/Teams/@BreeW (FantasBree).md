@@ -6,8 +6,8 @@
 --- 
 # Trophy Case
 
-![SilverMedal.png](/img/user/z_Assets/img/SilverMedal.png)
-<mark class="grey mark-border">2024 Prairie View North Runner-Up</mark>
+![2024-north-run-banner-breew.png|2024 Prairie View North Playoff Runner-Up banner|145](/img/user/z_Assets/img/trophies/2024-north-run-banner-breew.png)
+
 # Season Statistics
 | **League (Season)** | **Regular Season W/L** | **Playoff Finish** | **[[Site/Glossary/Absolute Win-Loss (AWL)\|AWL]]** | **Points-For** |
 | ------------------- | ---------------------- | ------------------ | ------------------------------------ | -------------- |

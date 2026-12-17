@@ -6,8 +6,8 @@
 --- 
 # Trophy Case
 
-![SilverMedal.png](/img/user/z_Assets/img/SilverMedal.png)
-<mark class="grey mark-border">2025 Prairie View South Runner-Up</mark>
+![2025-south-run-banner-cpence0712.png|2025 Prairie View South Playoff Runner-Up banner|145](/img/user/z_Assets/img/trophies/2025-south-run-banner-cpence0712.png)
+
 # Season Statistics
 | **League (Season)** | **Regular Season W/L** | **Playoff Finish** | **[[Site/Glossary/Absolute Win-Loss (AWL)\|AWL]]** | **Points-For** |
 | ------------------- | ---------------------- | ------------------ | ------------------------------------ | -------------- |

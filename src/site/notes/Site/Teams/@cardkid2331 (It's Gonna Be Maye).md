@@ -6,11 +6,8 @@
 --- 
 # Trophy Case
 
-![SilverMedal.png](/img/user/z_Assets/img/SilverMedal.png)
-<mark class="grey mark-border">2025 Prairie View North Runner-Up</mark>
+![2025-north-run-banner-cardkid2331.png|2025 Prairie View North Playoff Runner-Up banner|145](/img/user/z_Assets/img/trophies/2025-north-run-banner-cardkid2331.png) ![2025-north-reg-banner-cardkid2331.png|2025 Prairie View North Regular Season Winner banner|145](/img/user/z_Assets/img/trophies/2025-north-reg-banner-cardkid2331.png) ![2024-south-third-banner-cardkid2331.png|2024 Prairie View South Playoff Third Place banner|145](/img/user/z_Assets/img/trophies/2024-south-third-banner-cardkid2331.png)
 
-![BronzeMedal.png](/img/user/z_Assets/img/BronzeMedal.png)
-<mark class="orange mark-default">2024 Prairie View South 3rd Place Finisher</mark>
 # Season Statistics
 | **League (Season)** | **Regular Season W/L** | **Playoff Finish** | **[[Site/Glossary/Absolute Win-Loss (AWL)\|AWL]]** | **Points-For** |
 | ------------------- | ---------------------- | ------------------ | ------------------------------------ | -------------- |

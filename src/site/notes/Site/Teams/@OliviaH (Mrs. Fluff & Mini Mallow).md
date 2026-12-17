@@ -6,14 +6,10 @@
 --- 
 # Trophy Case
 
-![BronzeMedal.png](/img/user/z_Assets/img/BronzeMedal.png)
-<mark class="orange mark-border">2025 Prairie View North 3rd Place Finisher</mark>
+![2021-pvffl-grand-trophy-oliviah.png|2021 PVFFL Grand Champion trophy|145](/img/user/z_Assets/img/trophies/2021-pvffl-grand-trophy-oliviah.png)
 
-![SilverMedal.png](/img/user/z_Assets/img/SilverMedal.png)
-<mark class="grey mark-border">2024 Prairie View South Runner-Up</mark>
+![2025-north-third-banner-oliviah.png|2025 Prairie View North Playoff Third Place banner|145](/img/user/z_Assets/img/trophies/2025-north-third-banner-oliviah.png) ![2024-south-run-banner-oliviah.png|2024 Prairie View South Playoff Runner-Up banner|145](/img/user/z_Assets/img/trophies/2024-south-run-banner-oliviah.png) ![2024-south-reg-banner-oliviah.png|2024 Prairie View South Regular Season Winner banner|145](/img/user/z_Assets/img/trophies/2024-south-reg-banner-oliviah.png) ![2024-south-pts-banner-oliviah.png|2024 Prairie View South Points Leader banner|145](/img/user/z_Assets/img/trophies/2024-south-pts-banner-oliviah.png) ![2021-pvffl-grand-banner-oliviah.png|2021 PVFFL Grand Champion banner|145](/img/user/z_Assets/img/trophies/2021-pvffl-grand-banner-oliviah.png)
 
-![ChampTrophy128.png](/img/user/z_Assets/img/ChampTrophy128.png)
-<mark class="yellow">2021 PVFFL Grand Champion*</mark>
 <font size="2">*2021 season was pre-Sleeper, so stats are lost to the void.</font>
 # Season Statistics
 | **League (Season)** | **Regular Season W/L** | **Playoff Finish** | **[[Site/Glossary/Absolute Win-Loss (AWL)\|AWL]]** | **Points-For** |

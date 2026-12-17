@@ -6,11 +6,10 @@
 --- 
 # Trophy Case
 
-![ChampTrophy128.png](/img/user/z_Assets/img/ChampTrophy128.png)
-<mark class="yellow">2023 PVFFL Grand Champion</mark>
+![2023-pvffl-grand-trophy-commissionersmore.png|2023 PVFFL Grand Champion trophy|145](/img/user/z_Assets/img/trophies/2023-pvffl-grand-trophy-commissionersmore.png)
 
-![SilverMedal.png](/img/user/z_Assets/img/SilverMedal.png)
-<mark class="grey mark-border">2022 Prairie View South Runner-Up</mark>
+![2026-north-reg-banner-commissionersmore.png|2026 Prairie View North Regular Season Winner banner|145](/img/user/z_Assets/img/trophies/2026-north-reg-banner-commissionersmore.png) ![2023-pvffl-grand-banner-commissionersmore.png|2023 PVFFL Grand Champion banner|145](/img/user/z_Assets/img/trophies/2023-pvffl-grand-banner-commissionersmore.png) ![2023-pvffl-reg-banner-commissionersmore.png|2023 Prairie View Regular Season Winner banner|145](/img/user/z_Assets/img/trophies/2023-pvffl-reg-banner-commissionersmore.png) ![2023-pvffl-pts-banner-commissionersmore.png|2023 Prairie View Points Leader banner|145](/img/user/z_Assets/img/trophies/2023-pvffl-pts-banner-commissionersmore.png) ![2022-south-run-banner-commissionersmore.png|2022 Prairie View South Playoff Runner-Up banner|145](/img/user/z_Assets/img/trophies/2022-south-run-banner-commissionersmore.png)
+
 # League History
 | **League (Season)** | **Regular Season W/L** | **Playoff Finish** | **[[Site/Glossary/Absolute Win-Loss (AWL)\|AWL]]** | **Points-For** |
 | ------------------- | ---------------------- | ------------------ | ------------------------------------ | -------------- |
